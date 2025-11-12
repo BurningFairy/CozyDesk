@@ -1,0 +1,37 @@
+
+
+@font-face {
+    font-family: 'Digital-7';
+    src: url('../assets/fonts/digital-7\ \(mono\).ttf') format('truetype');
+}
+
+.clock-Wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0;
+    background-color: rgb(248, 213, 219);
+}
+
+@media (max-width: 600px) {
+  .clock-Wrapper {
+    gap: 1rem; /* preventing current-date from overlapping with the clock-text on phone*/
+    padding: 0.7rem; /* making sure the background color covers all of the text */
+  }
+}
+
+.clock-text {
+    font-family: 'Digital-7', monospace;
+    font-size: 4rem; 
+    color: rgb(207, 99, 117);
+    margin: 0;
+}
+
+.current-date {
+    font-family: 'Digital-7', monospace;
+    font-size: 1.6rem; 
+    color: rgb(207, 99, 117);
+    margin: 0;
+}
